@@ -12,9 +12,9 @@ A Home Assistant dashboard card with live departures for public transport stops 
 
 ## Installation
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=j0nes-L&repository=dvb-departures-ha&category=plugin)
+[![Open in the Marketplace](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=j0nes-L&repository=dvb-departures-ha&category=plugin)
 
-Or add `https://github.com/j0nes-L/dvb-departures-ha` in HACS as a custom repository of type **Dashboard**, then download it.
+Or go to **Settings → Marketplace → Add from link** and enter `https://github.com/j0nes-L/dvb-departures-ha`. On Home Assistant before 2026.11, add the same URL in HACS as a custom repository of type **Dashboard**.
 
 **Manual:** copy `dvb-departures-ha.js` to `/config/www/` and add `/local/dvb-departures-ha.js` as a dashboard resource of type JavaScript module.
 
